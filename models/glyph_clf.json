@@ -1,0 +1,26 @@
+{
+  "samples": 10022,
+  "pos": 8658,
+  "neg": 1364,
+  "cv_acc": 0.9692,
+  "folds": [
+    0.9671,
+    0.9681,
+    0.9701,
+    0.976,
+    0.9646
+  ],
+  "features": [
+    "log_h",
+    "log_aspect",
+    "extent",
+    "solidity",
+    "stroke_ratio",
+    "contrast",
+    "roundness",
+    "border_touch",
+    "area_frac"
+  ],
+  "pages": 203,
+  "crops": 710
+}

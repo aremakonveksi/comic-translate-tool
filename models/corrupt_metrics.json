@@ -1,0 +1,47 @@
+{
+  "dibuat": "2026-11-28T05:54:38",
+  "pemenang": "RandomForest",
+  "hasil": {
+    "CART": {
+      "acc": 0.8892,
+      "precision": 0.8664,
+      "recall": 0.9288,
+      "f1": 0.8965,
+      "fp": 187,
+      "fn": 93
+    },
+    "RandomForest": {
+      "acc": 0.8972,
+      "precision": 0.8806,
+      "recall": 0.9265,
+      "f1": 0.903,
+      "fp": 164,
+      "fn": 96
+    },
+    "GBDT": {
+      "acc": 0.8786,
+      "precision": 0.8491,
+      "recall": 0.9303,
+      "f1": 0.8878,
+      "fp": 216,
+      "fn": 91
+    },
+    "GaussianNB": {
+      "acc": 0.7567,
+      "precision": 0.9832,
+      "recall": 0.5383,
+      "f1": 0.6957,
+      "fp": 12,
+      "fn": 603
+    },
+    "LogReg": {
+      "acc": 0.8797,
+      "precision": 0.8518,
+      "recall": 0.9288,
+      "f1": 0.8886,
+      "fp": 211,
+      "fn": 93
+    }
+  },
+  "n_token": 12640
+}

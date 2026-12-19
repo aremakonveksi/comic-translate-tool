@@ -1,0 +1,65 @@
+{
+  "dibuat": "2026-11-28T04:44:38",
+  "korpus_pasangan": 384,
+  "leksikon": 676,
+  "garbled": {
+    "n": 725,
+    "pos": 370,
+    "fitur": [
+      "unk_ratio",
+      "short_ratio",
+      "novowel_ratio",
+      "weird_ratio",
+      "digit_ratio",
+      "avg_len",
+      "repeat_run",
+      "single_caps",
+      "n_words",
+      "double_space",
+      "known_ratio",
+      "mix_digit"
+    ],
+    "cv": {
+      "CART": 0.7531034482758621,
+      "RandomForest": 0.7475862068965518,
+      "GBDT": 0.7558620689655172,
+      "KNN": 0.646896551724138,
+      "GaussianNB": 0.6827586206896552,
+      "LogReg": 0.7517241379310345,
+      "Stacking": 0.7613793103448276
+    },
+    "pemenang": "Stacking",
+    "model": "smart_garbled.json"
+  },
+  "name": {
+    "n": 1231,
+    "pos": 38,
+    "fitur": [
+      "len_n",
+      "vowel_ratio",
+      "cons_run",
+      "freq_chap",
+      "freq_global",
+      "unknown_en",
+      "ends_vowel",
+      "capital",
+      "hyphen",
+      "syllables",
+      "prev_vocative",
+      "next_punct",
+      "caps_neigh",
+      "long_unknown"
+    ],
+    "cv": {
+      "CART": 0.994308943089431,
+      "RandomForest": 0.994308943089431,
+      "GBDT": 0.9926895098910503,
+      "KNN": 0.9934992264902405,
+      "GaussianNB": 0.9894440604325071,
+      "LogReg": 0.994308943089431,
+      "Stacking": 0.9935091010829137
+    },
+    "pemenang": "CART",
+    "model": "smart_name.json"
+  }
+}

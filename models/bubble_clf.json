@@ -1,0 +1,19 @@
+{
+  "feats": [
+    "area_frac",
+    "w_frac",
+    "h_frac",
+    "log_aspect",
+    "extent",
+    "solidity",
+    "roundness",
+    "whiteness",
+    "mean_lum",
+    "ink_frac",
+    "edge_density",
+    "log_area"
+  ],
+  "n": 539,
+  "pos": 102,
+  "cv_acc": 0.9110072689511941
+}

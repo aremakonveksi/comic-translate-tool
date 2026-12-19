@@ -1,0 +1,38 @@
+# --- rahasia: JANGAN pernah di-commit ---
+config/api_key.txt
+.env
+.env.*
+**/api_key.txt
+**/*credential*
+**/*secret*
+
+# --- hasil terjemahan & artefak kerja (wajib diabaikan) ---
+# PDF chapter (h0_ml*, ch0_*, Bab*, *.pdf) kecuali jika memang berkas contoh kecil di data/
+*.pdf
+!data/**/*.pdf
+# gambar hasil render / work dir / crop
+data/work*/
+**/rendered/
+**/r[0-9][0-9][0-9][0-9].{jpg,png}
+**/p[0-9][0-9][0-9][0-9].{jpg,png}
+**/review*/
+**/w_ml*/
+**/*_test.{jpg,png,pdf}
+**/*_crop*.png
+**/*_compare*.{png,jpg}
+**/*triptych*
+**/t[0-9]{1,2}.png
+# cache terjemahan (translation memory)
+data/cache_translate.json
+**/translations.json
+**/page_boxes.json
+
+# --- model besar (unduh terpisah) ---
+models/lama_fp32.onnx
+*.onnx
+
+# --- umum ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

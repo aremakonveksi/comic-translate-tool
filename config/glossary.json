@@ -1,0 +1,120 @@
+{
+  "terms": {
+    "shotgun": "senapan",
+    "monster": "monster",
+    "creature": "makhluk",
+    "zombie": "zombi",
+    "survivor": "yang selamat",
+    "shelter": "tempat perlindungan",
+    "teacher": "guru",
+    "student": "murid",
+    "principal": "kepala sekolah",
+    "nurse": "suster",
+    "homeroom": "wali kelas",
+    "class president": "ketua kelas",
+    "rooftop": "atap sekolah",
+    "basement": "ruang bawah tanah",
+    "emergency exit": "pintu darurat",
+    "promise": "janji",
+    "revenge": "balas dendam",
+    "bully": "bully",
+    "bullying": "perundungan",
+    "grit teeth": "gemeretuk gigi"
+  },
+  "baku_to_santai": {
+    "anda": "kamu",
+    "apakah": "apa",
+    "telah": "udah",
+    "adalah": "itu",
+    "tersebut": "itu",
+    "merupakan": "itu",
+    "demikian": "begitu",
+    "sehingga": "sampe",
+    "tidak dapat": "nggak bisa",
+    "tidak akan": "nggak bakal",
+    "tidak ada": "nggak ada",
+    "tidak tahu": "nggak tau",
+    "tidak mau": "nggak mau",
+    "tidak perlu": "nggak perlu",
+    "tidak": "nggak",
+    "saya": "aku",
+    "ingin": "mau",
+    "sangat": "banget",
+    "hanya": "cuma",
+    "tetapi": "tapi",
+    "sudah": "udah",
+    "bagaimana": "gimana",
+    "mengapa": "kenapa",
+    "sekarang": "sekarang",
+    "dapat": "bisa",
+    "dibuli": "dibully",
+    "di-bully": "dibully",
+    "mrs.": "Bu",
+    "ms.": "Bu",
+    "mr.": "Pak",
+    "gemertuk": "gemeretuk",
+    "gemeretak": "gemeretuk"
+  },
+  "tm_regex": [
+    [
+      "THEY BEAT[\\s\\S]*UP",
+      "Mereka mukulin aku."
+    ],
+    [
+      "TRIGGER WARNING[\\s\\S]*CONTAINS",
+      "PERINGATAN: Episode ini mengandung penggambaran penembakan di sekolah, kekerasan bersenjata, dan adegan yang mengganggu. Penonton disarankan berhati-hati."
+    ],
+    [
+      "RESPECTS FREEDOM",
+      "Meski menghargai kebebasan, kami juga paham konten seperti ini bisa menyinggung, traumatis, terutama di negara yang sering mengalami tragedi serupa."
+    ],
+    [
+      "IN CRISIS",
+      "Kalau kamu atau orang yang kamu kenal sedang dalam krisis, kunjungi situs bantuan yang tersedia."
+    ],
+    [
+      "SKIP THIS PROLOGUE",
+      "Kalau mau lewati prolog ini, silakan lanjut ke halaman berikutnya."
+    ],
+    [
+      "TRIGGER WARNING\\s*$",
+      "PERINGATAN"
+    ]
+  ],
+  "sfx_map": {
+    "pat": "TEPUK",
+    "pat pat": "TEPUK TEPUK",
+    "tremble": "GEMETAR",
+    "grit": "GEMERETUK",
+    "clench": "KEPAL",
+    "snicker": "CIKIKIK",
+    "ke ke ke": "KEKEKE",
+    "kekeke": "KEKEKE",
+    "hahaha": "WAHAHA",
+    "huh": "HUH",
+    "gasp": "HAAH",
+    "thud": "BRAK",
+    "whack": "PLAK",
+    "pow": "DOR",
+    "bang": "DOR",
+    "pfft": "PRRHT",
+    "cough": "UHUK",
+    "reach": "MERAIH",
+    "shiver": "MERINDING",
+    "shudder": "MERINDING",
+    "gulp": "GULP",
+    "sigh": "HUH",
+    "creak": "KRIK",
+    "stomp": "BRUK",
+    "clang": "KLANG",
+    "slam": "BRAM",
+    "puc": "SIAL",
+    "puck": "SIALAN",
+    "pff": "PRRHT",
+    "glance": "MELIRIK",
+    "turn": "BALIK",
+    "oof": "ADUH",
+    "plastic": "PLASTIK",
+    "puc kas": "SIALAN"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "feats": [
+    "baku_n",
+    "santai_n",
+    "len_ratio",
+    "identical",
+    "glossary_hit",
+    "weird_chars",
+    "ends_punct",
+    "log_words",
+    "digit_mismatch",
+    "ratio_ok"
+  ],
+  "n": 855,
+  "cv_acc": 0.9426900584795321
+}
